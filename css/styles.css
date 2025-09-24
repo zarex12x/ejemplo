@@ -1,0 +1,168 @@
+@font-face {
+    font-family: segoi-ui;
+    src: url('../segoe-ui-4-cufonfonts/Segoe\ UI.ttf');
+}
+.logo{
+    max-width: 50%;
+}
+body {
+    font-family: segoi-ui;
+}
+
+.encabezado ul{
+display: flex;
+list-style: none;
+flex-direction: row ;
+text-decoration: none;
+}
+.arriba{
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.arriba li{
+    margin-left: 2rem;
+}
+.arriba a{
+    text-decoration: none;
+    font-size: 1.8rem;
+    color: #053477;
+    font-weight: bold;
+
+}
+
+footer img{
+    width: 30%;
+    height: auto;
+}
+
+.portada {
+color: #053477;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+position: relative;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: left;
+text-align:left;
+padding: 200px 20px;
+
+
+background-image: url(/img/site-header-background.jpeg);
+}
+
+.contacto{
+    background-color: #2A4B7A;
+}
+
+.contacto h2{
+    color: #F75F1C;
+}
+
+.logos li{
+    max-width: 20%;
+}
+
+.contacto li {
+    color: white;
+}
+
+.boton{
+    Color: #ffffff;
+    background-color: #F75F1C;
+    font: size 1.8rem; 
+    padding: 1rem 3rem;
+    margin-top: 2rem;
+    display: inline-block;
+    text-align: center;
+    border: none;
+}
+.trabajo {
+    display: flex;
+    align-items: flex-start;
+    gap: 4rem; /* espacio entre titulo e items */
+    margin: 4rem 0;
+}
+
+.trabajo .titulo h2 {
+    font-size: 2.5rem;
+    color: #053477; /* azul */
+    margin: 0;
+    line-height: 1.2;
+}
+
+.items {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem; /* espacio entre cada item */
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem; /* espacio entre imagen y texto */
+}
+
+.item img {
+    width: 60px;
+    height: auto;
+}
+
+.item h3 {
+    color: #F75F1C; /* naranja */
+    font-size: 1.6rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.item p {
+    color: #053477; /* azul */
+    margin: 0;
+    max-width: 400px; /* controla ancho del texto */
+    
+}
+
+.equipo h2 {
+    font-size: 2.5rem;
+    color: #053477;
+    margin-bottom: 3rem;
+}
+
+.nuestro-equipo h2{
+    display: flex;
+    justify-content: center;
+}
+
+.nuestro-equipo img{
+    width: 80%;
+}
+
+.personas {
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+    
+}
+
+.persona {
+    max-width: 280px;
+    align-items: center;
+    
+}
+
+
+
+.persona h3 {
+    color: #F75F1C; /* naranja */
+    
+    font-size: 2.5rem;
+}
+
+.persona p {
+    color: #053477; /* azul */
+    font-size: 1rem;
+    
+}
